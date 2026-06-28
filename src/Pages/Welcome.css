@@ -1,0 +1,47 @@
+.welcome-page {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 30px;
+}
+
+.welcome-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1D2226;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.welcome-text {
+    font-size: 18px;
+    color: #7B7B7B;
+    line-height: 1.5;
+    margin-bottom: 28px;
+}
+
+.create-btn {
+    background: #6C25FF;
+    color: white;
+    border: none;
+    width: 100%;
+    height: 46px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 12px;
+}
+
+.login-btn {
+    background: #CEBAFB;
+    color: #1D2226;
+    border: none;
+    width: 100%;
+    height: 46px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}

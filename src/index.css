@@ -1,0 +1,42 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e5e5e5;
+    padding: 20px;
+}
+
+#root{
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
+
+.mobile-container {
+    width: min(430px, 95vw);
+    height: min(900px, 95vh);
+
+    background: #F7F8F9;
+    border-radius: 8px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.15);
+
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+button{
+    cursor:pointer;
+}
+
+input{
+    outline:none;
+}
