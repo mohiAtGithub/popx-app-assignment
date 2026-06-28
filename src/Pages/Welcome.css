@@ -34,8 +34,8 @@
     margin-bottom: 12px;
 }
 
-.login-btn {
-    background: #CEBAFB;
+.login-btn:hover {
+    background: #d6bafb;
     color: #1D2226;
     border: none;
     width: 100%;
